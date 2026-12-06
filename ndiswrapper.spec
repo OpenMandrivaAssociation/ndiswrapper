@@ -49,7 +49,7 @@ DKMS package for %{name} kernel module.
 
 %prep
 %setup -q
-%patch0 -p1 -b .cflags
+%patch 0 -p1 -b .cflags
 
 %build
 %setup_compile_flags
